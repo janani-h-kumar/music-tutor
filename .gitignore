@@ -1,0 +1,53 @@
+# Data
+data/
+logs/
+config/
+output/
+local_vault.json
+example_dsl.yml
+
+# Database
+*.db
+*.sqlite
+
+
+# Virtual environment
+venv/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+logs/
+
+
+# Configuration with sensitive data
+config.yaml
+.env
+logs/*
+*.env.*
+.env.local
+configs/credentials.json
+configs/token.json
+PLAN.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+__pycache__/
+ruff_cache/
+.mypy_cache/
+.coverage

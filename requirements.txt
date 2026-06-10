@@ -1,0 +1,25 @@
+# Trinity Music Theory Tutor — Python dependencies
+# Install with:
+#   pip install -r requirements.txt --break-system-packages
+#
+# Or in a virtual environment:
+#   python -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+-e .  # install the local package (trinity-tutor) in editable mode
+
+# ── Core ────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── PDF extraction ──────────────────────────────────────────
+PyMuPDF>=1.24.0          # provides `import fitz`
+
+# ── Music notation ──────────────────────────────────────────
+music21>=9.1.0           # MXL parsing (replaces 3 old converters)
+
+# ── LLM backends ────────────────────────────────────────────
+ollama>=0.2.0            # local Ollama client
+anthropic>=0.28.0        # Claude cloud API
+
+# ── Utilities ───────────────────────────────────────────────
+pyyaml>=6.0              # YAML support (was missing, caused import crash)
+python-dotenv>=1.0.0     # load ANTHROPIC_API_KEY from .env file
